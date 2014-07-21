@@ -1,1 +1,1 @@
-Welcome to the Sessions wiki!
+- [[Session_00]]
