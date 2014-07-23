@@ -2,7 +2,7 @@
 ### 会場説明
 - 会場：18:00-21:30
 - 費用：無料（国分寺市内の会社に在勤者に限り）
-- 飲食：
+- 飲食：飲み物OK、食べ物基本NG
 
 ### タイムテーブル
 - 18:00〜
@@ -53,3 +53,7 @@
 ## コミュニケーション
 - ここ（GitHub）・・・アジェンダやまとめ
 - ChatWork・・・連絡用
+
+## LT置き場
+
+- [the hottest device and Scraping入門](http://slides.com/ryosukeigarashi/kokubunjistudy00)（五十嵐）
