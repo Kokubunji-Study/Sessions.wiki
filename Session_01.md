@@ -22,4 +22,4 @@
 
 
 ## LT置き場
-
+- [Web通信](https://docs.google.com/presentation/d/196ZH6B2OuUzue-4FPsZpqNmU8lnR5gbPq0o35YCAK04/edit?usp=sharing)
