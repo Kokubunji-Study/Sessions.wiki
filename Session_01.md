@@ -23,3 +23,4 @@
 
 ## LT置き場
 - [Web通信（五十嵐）](https://docs.google.com/presentation/d/196ZH6B2OuUzue-4FPsZpqNmU8lnR5gbPq0o35YCAK04/edit?usp=sharing)
+- [Javascriptにおけるスクレイピング技術（坂井）] (http://slides.com/janedoe/javascript#/)
