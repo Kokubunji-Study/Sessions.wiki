@@ -22,4 +22,4 @@
 - テーマ
 
 ## LT置き場
-- [ゲームを作る技術（iOS編）](https://docs.google.com/presentation/d/1Xfp9eTgLwaGzXoAlj26a1ju46qAd2FSBZorSUhK8YHA/edit?usp=sharing)（五十嵐）(http://slides.com/janedoe/enchant-js#/)（坂井）
+- [ゲームを作る技術（iOS編）](https://docs.google.com/presentation/d/1Xfp9eTgLwaGzXoAlj26a1ju46qAd2FSBZorSUhK8YHA/edit?usp=sharing)（五十嵐）- [enchant.jsを使用したゲーム製作～enchant.jsの紹介～](http://slides.com/janedoe/enchant-js#/)（坂井）
