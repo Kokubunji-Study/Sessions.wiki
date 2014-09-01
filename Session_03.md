@@ -10,7 +10,7 @@
 - 　設営
 - 18:15〜
 - 　Lightning Talk
--   Code Review
+- 　Code Review
 - 　自由時間
 - 21:00〜
 - 　次回の確認（20分）
