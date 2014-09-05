@@ -23,4 +23,5 @@
 - テーマ
 
 ## LT置き場
+- [コードレビューをしよう！](https://docs.google.com/presentation/d/1J62gGjVv_kJdz-dI2TvhzFOe6kz_NBpuMb4B5a9SWkI/edit?usp=sharing)（五十嵐）
 - [戦術シミュレーションゲーム制作① ～移動範囲設定アルゴリズム篇～](http://slides.com/janedoe/218923#/)（坂井）
