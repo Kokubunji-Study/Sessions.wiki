@@ -42,4 +42,6 @@
 - テーマ
 
 ## LT置き場
-- 
+- [今すぐポチりたくなる
+RubyMine](https://docs.google.com/presentation/d/1Byg-79eROdJ0bmn-ILnloVSMibPTWMWWudOEdMLhA2k/edit?usp=sharing)（五十嵐）
+- （くぼっち）
