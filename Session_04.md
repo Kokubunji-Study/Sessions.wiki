@@ -44,4 +44,5 @@
 ## LT置き場
 - [今すぐポチりたくなる
 RubyMine](https://docs.google.com/presentation/d/1Byg-79eROdJ0bmn-ILnloVSMibPTWMWWudOEdMLhA2k/edit?usp=sharing)（五十嵐）
-- [無題](https://docs.google.com/presentation/d/1lOWZnlPWDs-ENFhh71U3wtIOB2Zp7XKy58SMQitTBJU/pub?start=false&loop=false&delayms=3000)（ひげ）
+- [MacでASP.NET MVCを動かす](https://docs.google.com/presentation/d/1lOWZnlPWDs-ENFhh71U3wtIOB2Zp7XKy58SMQitTBJU/pub?start=false&loop=false&delayms=3000)（ひげ）
+ - [補足のブログ記事](http://hondallica.hateblo.jp/entry/2014/09/23/171517)
