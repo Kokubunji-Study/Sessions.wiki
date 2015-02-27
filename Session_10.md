@@ -20,6 +20,8 @@
 - [Startupを体験しよう！](https://docs.google.com/presentation/d/1xuOIWkBS_jEqymyByg9hr8m-9bVVuKqoCun69_RiywM/edit?usp=sharing)
 
 （テーマンをみんなで話し合った結果）
+
+```
 会社で使えるもの、楽ができるもの
 　ブラウザのアドオン、Chromeはお手軽
 　ガルーンを使いやすくする
@@ -31,6 +33,7 @@
 　　メールの既読と削除のボタン位置を入れ替える
 　　メールボックスの容量問題
 　　　Seleniumでエクスポート→削除
+```
 
 ## ふりかえり(KPT)
 
